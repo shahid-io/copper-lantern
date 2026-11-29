@@ -1,6 +1,7 @@
 # copper-lantern
 
-My AI engineering study track: 17 chapters, 3 projects, 12 weeks at 3 hours a day.
+My AI engineering study track: 17 chapters, 3 projects and a 12-module maths track, over 12 weeks at
+about 3 hours 45 minutes a day.
 
 The goal: by the end, independently design and build an AI-powered application, explain its
 architecture, integrate models and data, implement agents, evaluate quality, secure it and deploy it to
@@ -11,6 +12,7 @@ production.
 | File | Open it when |
 |---|---|
 | [INDEX.md](INDEX.md) | You want to know **what to study next**: 17 short chapters in study order, each with what, why, what's inside, what to build, week and hours. |
+| [MATHS.md](MATHS.md) | You do your **daily 45 minutes of maths**: 12 weekly modules with exact formulas, where each is used in AI, a practice task and a free resource. |
 | [ROADMAP.md](ROADMAP.md) | You are **inside a topic** and want every subtopic, technology and hands-on task, plus the 28-point checklist. |
 | [sources/](sources/reel-ai-engineering-stack.md) | You want the **original 12-point reel** this started from, with its full transcript. |
 | [notes/](notes/TEMPLATE.md) | You **finish a study day or week**: copy the template to `notes/week-NN.md`. |
@@ -43,6 +45,23 @@ Tick a week when its deliverable works. Chapter numbers point to [INDEX.md](INDE
 - [ ] **Week 12:** Final application, governance and privacy, documentation (ch 16 and 17, 20 h)
 - [ ] **Deliverable:** Project 3, a deployed AI SaaS with monitoring, evals and security
 
+### Maths track (45 min a day, alongside)
+
+Details and formulas in [MATHS.md](MATHS.md).
+
+- [ ] **Week 1:** Notation, functions, exponentials and logs
+- [ ] **Week 2:** Vectors, norms, dot product, cosine similarity
+- [ ] **Week 3:** Matrices and linear layers
+- [ ] **Week 4:** Retrieval maths: TF-IDF, BM25, ranking metrics
+- [ ] **Week 5:** Probability foundations
+- [ ] **Week 6:** Softmax and sampling
+- [ ] **Week 7:** Calculus: derivatives, chain rule, gradients (build micrograd)
+- [ ] **Week 8:** Optimization, loss, SVD and LoRA maths
+- [ ] **Week 9:** Statistics for evals
+- [ ] **Week 10:** Production numbers: percentiles, throughput, cost
+- [ ] **Week 11:** Information theory: entropy, cross-entropy, KL, perplexity
+- [ ] **Week 12:** Transformer maths: attention, parameter count, memory, KV cache
+
 ## The three projects
 
 One codebase that grows, not three throwaway ones.
@@ -53,12 +72,13 @@ One codebase that grows, not three throwaway ones.
 | 2. AI research and workflow agent | 2 | Project 1 plus LangGraph, tools, web search, MCP, memory and human approval. |
 | 3. Production AI SaaS platform | 3 | Project 2 plus Next.js, FastAPI, Redis, routing, guardrails, evals, Langfuse, Docker, AWS, CI/CD. |
 
-## Daily routine (3 hours)
+## Daily routine (3 hours 45 minutes)
 
 | Activity | Time |
 |---|---|
 | Learn concepts | 60 min |
 | Code and experiment | 90 min |
+| Maths: by hand first, then in NumPy | 45 min |
 | Notes and revision | 20 min |
 | Architecture review and debugging | 10 min |
 

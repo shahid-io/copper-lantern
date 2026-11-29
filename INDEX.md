@@ -7,6 +7,9 @@ plan); the § number points to the full section in the roadmap.
 **Time budget:** 3 hours a day, about 20 hours a week, about 240 hours over 12 weeks.
 Each day: 60 min concepts, 90 min coding, 20 min notes, 10 min architecture and debugging.
 
+**Plus the maths track:** 45 min a day, about 60 hours, in 12 modules timed to land just before the
+chapter that needs them. See [MATHS.md](MATHS.md); each chapter below names its maths week.
+
 ## Contents
 
 | Ch | Topic | Roadmap | Week | Hours | Depth |
@@ -53,6 +56,7 @@ Month 1 deliverable: a document-based AI knowledge assistant with citations (Pro
   - Maths: vectors, matrices, probability, statistics, derivatives, gradient descent, loss functions.
   - ML: supervised and unsupervised learning, classification, regression, clustering, neural networks.
 - **Build:** a small Pandas and Scikit-learn classifier in a notebook.
+- **Maths:** [MATHS.md](MATHS.md) week 1 (notation, logs); the whole maths track replaces the maths part of this chapter.
 
 ## Chapter 2. Foundation models
 **Roadmap [§2](ROADMAP.md#2-foundation-models) · Week 1 · 8 h · Strong**
@@ -67,6 +71,7 @@ Month 1 deliverable: a document-based AI knowledge assistant with citations (Pro
   - Open-weight vs proprietary, limits, hallucinations.
   - Providers: OpenAI, Claude, Gemini, Llama, Mistral, Qwen, DeepSeek, Cohere.
 - **Build:** the same small app on three providers; compare quality, latency, tokens, price, structured output.
+- **Maths:** [MATHS.md](MATHS.md) weeks 3 and 5 (matrices, probability); week 12 for the full transformer.
 
 ## Chapter 3. Compute and inference
 **Roadmap [§1](ROADMAP.md#1-compute-and-inference) · Week 1 · 4 h · Fundamentals**
@@ -81,6 +86,7 @@ Month 1 deliverable: a document-based AI knowledge assistant with citations (Pro
   - Context window, distributed inference, model serving.
   - Tools: Ollama, vLLM, llama.cpp, Hugging Face, TensorRT-LLM.
 - **Build:** run a small model with Ollama; compare quantized versions on latency and memory.
+- **Maths:** [MATHS.md](MATHS.md) week 12 (parameter count, memory, KV cache, FLOPs).
 
 ## Chapter 4. Prompt engineering and LLM APIs
 **Roadmap [§3](ROADMAP.md#3-prompt-engineering) · Week 2 · 20 h · Strong**
@@ -95,6 +101,7 @@ Month 1 deliverable: a document-based AI knowledge assistant with citations (Pro
   - Limits: prompt injection awareness, context window and long-context management, prompt evaluation.
   - Tools: OpenAI, Anthropic and Gemini APIs, LangChain, DSPy, Promptfoo.
 - **Build:** a support assistant that classifies a question, extracts details and returns validated JSON.
+- **Maths:** [MATHS.md](MATHS.md) week 6 (softmax, temperature, top-k, top-p, logprobs).
 
 ## Chapter 5. Data engineering and RAG
 **Roadmap [§4](ROADMAP.md#4-data-engineering-and-rag) · Weeks 3 and 4 · 40 h · Very strong**
@@ -110,6 +117,7 @@ Month 1 deliverable: a document-based AI knowledge assistant with citations (Pro
   - **F. Private data:** permission-aware retrieval, tenant isolation, row-level security, text-to-SQL.
   - Tools: pgvector, Qdrant, Pinecone, Elasticsearch, Unstructured, Docling, LlamaIndex.
 - **Build:** Project 1. Upload docs, chunk, embed into pgvector, retrieve, answer with citations and per-document permissions.
+- **Maths:** [MATHS.md](MATHS.md) weeks 2, 3 and 4 (vectors and similarity, matrices, BM25 and ranking metrics).
 
 ---
 
@@ -129,6 +137,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - Safety: isolation between users, privacy and consent.
   - Tools: Postgres, Redis, MongoDB, LangGraph checkpointers, Mem0, Zep, Letta.
 - **Build:** an assistant that remembers preferences, projects and decisions after you close and reopen it.
+- **Maths:** [MATHS.md](MATHS.md) week 5 (probability).
 
 ## Chapter 7. Agents and tools
 **Roadmap [§7](ROADMAP.md#7-agents-and-tools) · Week 6 · 20 h · Very strong**
@@ -143,6 +152,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - **E. Protocols:** MCP (clients, servers, tools, resources, prompts, transports), A2A.
   - Tools: LangGraph, OpenAI Agents SDK, Pydantic AI, CrewAI, AutoGen, MCP SDK.
 - **Build:** Project 2. A research agent that searches, reads, extracts, cites and asks for approval before external actions.
+- **Maths:** [MATHS.md](MATHS.md) week 5 (probability of multi-step success).
 
 ## Chapter 8. Guardrails and AI security
 **Roadmap [§8](ROADMAP.md#8-guardrails-and-ai-security) · Week 7 · 8 h · Strong**
@@ -156,6 +166,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - **D. AI-specific:** OWASP Top 10 for LLMs, data and retrieval poisoning, excessive agency, tenant isolation.
   - Tools: NeMo Guardrails, Guardrails AI, LLM Guard, Lakera, Presidio, Pydantic.
 - **Build:** attack your own RAG app (cross-user leaks, injected docs, key exposure) and add checks for each.
+- **Maths:** [MATHS.md](MATHS.md) week 9 (precision and recall of detectors).
 
 ## Chapter 9. Model routing and caching
 **Roadmap [§9](ROADMAP.md#9-model-routing-and-caching) · Week 7 · 6 h · Working knowledge**
@@ -168,6 +179,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - **C. Performance:** token optimization, streaming, batching, pooling, deduplication, backoff.
   - Tools: Redis, LiteLLM, Portkey, GPTCache, provider prompt caching.
 - **Build:** a router (simple to small model, hard to strong model, failure to fallback) with Redis caching; measure the savings.
+- **Maths:** [MATHS.md](MATHS.md) weeks 6 and 10 (logprob confidence, cost and cache-hit maths).
 
 ## Chapter 10. Multimodal AI
 **Roadmap [§14](ROADMAP.md#14-multimodal-ai) · Week 7 · 6 h · Working knowledge**
@@ -181,6 +193,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - Retrieval: multimodal embeddings, cross-modal retrieval, multimodal RAG.
   - Tools: Whisper, ElevenLabs, Gemini, Qwen-VL, CLIP.
 - **Build:** upload an image and ask questions about it; then add audio transcription and summary.
+- **Maths:** [MATHS.md](MATHS.md) week 2 (embeddings shared across text and images).
 
 ## Chapter 11. Fine-tuning and model adaptation
 **Roadmap [§6](ROADMAP.md#6-fine-tuning-and-model-adaptation) · Week 8 · 20 h · Fundamentals + one exercise**
@@ -194,6 +207,7 @@ Month 2 deliverable: a tool-using AI agent with memory, RAG and human approval (
   - Advanced: RLHF, DPO, reward models, synthetic data, distillation, model merging.
   - Tools: Hugging Face Transformers and Datasets, TRL, PEFT, Unsloth, Axolotl, Weights & Biases.
 - **Build:** LoRA-tune a small open model to follow one strict output format or classify one task.
+- **Maths:** [MATHS.md](MATHS.md) weeks 7, 8 and 11 (chain rule, optimizers, LoRA, cross-entropy and KL).
 
 ---
 
@@ -216,6 +230,7 @@ Month 3 deliverable: a deployed AI application with monitoring, evals, security 
   - **F. Strategies:** unit, integration, end-to-end, load, adversarial, A/B, online vs offline.
   - Tools: Ragas, DeepEval, Promptfoo, Inspect AI, OpenAI Evals, LangSmith.
 - **Build:** 100 questions with expected answers for your RAG app; rerun them after every change.
+- **Maths:** [MATHS.md](MATHS.md) weeks 9 and 11 (confidence intervals, paired tests, perplexity).
 
 ## Chapter 13. Observability and tracing
 **Roadmap [§10](ROADMAP.md#10-observability-and-tracing) · Week 10 · 20 h · Strong**
@@ -230,6 +245,7 @@ Month 3 deliverable: a deployed AI application with monitoring, evals, security 
   - **E. AI-specific:** prompt and context inspection, agent trajectories, hallucination and feedback monitoring.
   - Tools: Langfuse, LangSmith, Arize Phoenix, OpenTelemetry, Prometheus, Grafana, Helicone.
 - **Build:** Langfuse on one full request (input, prompt, retrieval, model, tools, response); find where time and money go.
+- **Maths:** [MATHS.md](MATHS.md) week 10 (percentiles, Little's law, cost per request).
 
 ## Chapter 14. Deployment, infrastructure and LLMOps
 **Roadmap [§15](ROADMAP.md#15-ai-deployment-infrastructure-and-mlops--llmops) · Week 11 · 12 h · Strong**
@@ -245,6 +261,7 @@ Month 3 deliverable: a deployed AI application with monitoring, evals, security 
   - MLOps vs LLMOps: training lifecycle vs prompt, RAG and agent lifecycle.
   - Tools: Docker, AWS, Kubernetes, GitHub Actions, MLflow, Terraform.
 - **Build:** containerize Project 3, deploy it to AWS, and ship it through a CI/CD pipeline.
+- **Maths:** [MATHS.md](MATHS.md) week 12 (sizing GPU memory).
 
 ## Chapter 15. AI architecture and system design
 **Roadmap [§16](ROADMAP.md#16-ai-architecture-and-system-design) · Week 11 · 8 h · Very strong**
@@ -258,6 +275,7 @@ Month 3 deliverable: a deployed AI application with monitoring, evals, security 
   - AI-specific: multi-model architecture, provider abstraction, vendor lock-in, capacity planning, cost.
   - 8 patterns: basic LLM app, RAG, agentic workflow, multi-agent, hybrid RAG + agent, human-in-the-loop, multi-model routing, event-driven AI.
 - **Build:** draw the architecture of Project 3 and write one line on why each component is there.
+- **Maths:** [MATHS.md](MATHS.md) week 10 (throughput and capacity).
 
 ## Chapter 16. Application layer (final project)
 **Roadmap [§12](ROADMAP.md#12-application-layer) · Week 12 · 16 h (plus all project weeks) · Very strong**
